@@ -307,7 +307,7 @@
     "compensationAndTraining": "Compensation is structured on a transparent, fixed per-reel or per-project technical retainer rate, protecting you from unpaid editorial hours. Payments are wired via corporate transfer in two gates: 50% upon session prep completion and template sign-off, and 50% upon verified stem delivery and final Master Cue Sheet ingestion into the studio vault. Music Editors who consistently execute frame-accurate conforms and maintain zero-defect stem pipelines receive priority placement across all upcoming Hubani film slates and senior technical oversight roles within the division. Hubani Limited is an equal opportunity employer. All applications are evaluated objectively based on technical accuracy, post-production workflow speed, and editorial reliability.",
     "applicationEmail": "careers@hubani.org",
     "applicationInstructions": "Submit your application package to careers@hubani.org (Subject Line: Music Editor & DAW Engineer Application - [Your Name]) including: (1) your technical and editorial resume highlighting film/TV music editing, picture recut conforming, and DAW/VEP template management; (2) a system and DAW setup summary listing your primary DAWs, operating system environment, and experience with timecode sync, frame-rate conversions, and stem delivery workflows; and (3) notable credits for any feature films, streaming series, trailers, or interactive media projects where you served as Music Editor, Assistant Engineer, or Technical Score Prep.",
-    "status": "active"
+    "status": "closed"
   },
   {
     "id": "hubani-job-005",
@@ -380,6 +380,6 @@
     "compensationAndTraining": "Compensation is locked to a transparent, fixed per-minute-of-music rate based on final approved cue durations, protecting you from unpaid scope creep. Payments are wired via corporate transfer in two stages: 50% upon Lead Composer sign-off on the v01 spatial/stereo reference mix, and 50% upon verified delivery of QC-passed ADM BWF, 5.1, and stereo masters into the studio vault. Mix engineers who consistently deliver theatrical-grade Atmos mixes that pass studio QC without rejections receive priority retainer placement across all upcoming Hubani film slates and BOTYA broadcast productions. Hubani Limited is an equal opportunity employer. All applications are evaluated blindly based on sonic clarity, dynamic control, and technical QC precision.",
     "applicationEmail": "careers@hubani.org",
     "applicationInstructions": "Submit your application package to careers@hubani.org (Subject Line: Atmos Mix Engineer Application - [Your Name]) including: (1) your mix reel (3 tracks max) with stereo bounces, and binaural Atmos renders if available, showcasing a hybrid/trailer score, an intimate orchestral cue, and a mix-under-dialogue test; (2) your studio and room calibration specs, covering your 7.1.4 speaker array, room treatment, Dolby Atmos Renderer version, and calibration method; and (3) notable credits for any theatrical films, streaming series, video games, or major trailer campaigns you have mixed or mastered.",
-    "status": "active"
+    "status": "closed"
   }
 ]
